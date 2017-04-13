@@ -11,7 +11,7 @@ Where $ARCH is `i686` or `x86_64` (matching your system).
         export PATH=/$MINGW/bin:/usr/bin  
 
 - Build db-4.8
-        Download http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz
+        Download http://download.oracle.com/berkeley-db/db-4.8.30.NC.tar.gz  
         Unpack it
         Edit cd db-4.8.30.NC/dist/config.sub : find string "-mingw32* |" and replace by "-mingw32* | -msys* |"  
         cd db-4.8.30.NC/build_unix  
