@@ -19,7 +19,7 @@ Where $ARCH is `i686` or `x86_64` (matching your system).
         make  
         make install  
 
-- Build gostcoin
+- Build gostcoin  
         mkdir -p /c/dev/gostcoin  
         cd /c/dev/gostcoin  
         git clone https://github.com/GOSTSec/gostcoin.git  
