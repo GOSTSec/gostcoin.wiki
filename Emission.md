@@ -8,5 +8,5 @@ Block target speed: 3 minutes
 
 Block speed retargeting: every block, using Kimoto Gravity Well starting block 33333, and classic BTC algorithm before  
 
-Current block reward: 5 GST per block  
+Current block reward: 5 GST per block, will be 2.5 GST after block 306600, that's estimated for December, 2018   
 
