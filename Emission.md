@@ -10,3 +10,13 @@ Block speed retargeting: every block, using Kimoto Gravity Well starting block 3
 
 Current block reward: 5 GST per block, will be 2.5 GST after block 306600, that's estimated for December, 2018   
 
+***
+#### Total GST mined vs. time
+![Total GST mined vs. time](https://pp.userapi.com/c638125/v638125943/54c73/8i21Z35-dBk.jpg)
+
+***
+#### Full list of rewards.
+##### When block number less than 42000 then reward equal 4.2 GST plus comission.
+##### When block number more than 42000 and less than 77777 then reward it is 7 GST.
+##### When block number equal 77778 then reward it is 10 GST.
+##### After... 5 / 2^(N/306600) where N equal number of block.
