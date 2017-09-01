@@ -5,7 +5,7 @@
 
 ##### Links
 - [Bulding daemon for Windows (MSYS)](https://github.com/GOSTSec/gostcoin/wiki/Bulding-daemon-for-Windows-(MSYS))
-- [https://github.com/GOSTSec/gostcoin/wiki/Cryptography](Cryptography)
-- [https://github.com/GOSTSec/gostcoin/wiki/Emission](Emission)
+- [Cryptography](https://github.com/GOSTSec/gostcoin/wiki/Cryptography)
+- [Emission](https://github.com/GOSTSec/gostcoin/wiki/Emission)
 - [Genesis](https://github.com/GOSTSec/gostcoin/wiki/Genesis)
 - [Mining](https://github.com/GOSTSec/gostcoin/wiki/Mining)
