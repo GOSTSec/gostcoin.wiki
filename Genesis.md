@@ -7,4 +7,4 @@
 ***
 
 ##### Genesis, what it is?!
-- Okey, you are want know what it is? In simply meaning It is first block, which need for next work of network. If you are want more information you can find it [here](https://en.bitcoin.it/wiki/Genesis_block)
+- Okey, you are want know what it is? In simply meaning It is first block, which is needed for next work of network. If you are want more information you can find it [here](https://en.bitcoin.it/wiki/Genesis_block)
