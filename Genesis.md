@@ -7,3 +7,8 @@
 ***
 
 * Genesis block text: "02/Apr/2017:  GOST R 34.11-2012 - orignal"
+
+***
+
+### Genesis, what it is?!
+- Okey, you are want know that it is? In simply meaning It is first block, which need for next work of network. If you are want more information you can find it [here](https://en.bitcoin.it/wiki/Genesis_block)
