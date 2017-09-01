@@ -1,7 +1,7 @@
 ## Welcome to the gostcoin wiki!
 #### Who are we?
 + We are the first cryptowallet which uses hash and signature algorithms of GOST
-+ Of course, Gthere are few types of GOST, basically stading for "gorvenment stardard". We use two of them [GOST R 34.11-2012](https://en.wikipedia.org/wiki/Streebog), GOST R 34.10-2012
++ Of course, there are few types of GOST, basically stading for "gorvenment stardard". We use two of them [GOST R 34.11-2012](https://en.wikipedia.org/wiki/Streebog), GOST R 34.10-2012
 
 ##### Links
 - [Bulding daemon for Windows (MSYS)](https://github.com/GOSTSec/gostcoin/wiki/Bulding-daemon-for-Windows-(MSYS))
