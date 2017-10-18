@@ -10,5 +10,5 @@
 - [Genesis](https://github.com/GOSTSec/gostcoin/wiki/Genesis)
 - [Mining](https://github.com/GOSTSec/gostcoin/wiki/Mining)
 
-##### [RU]
+##### [RU] Links
 - [Mining in pool](https://github.com/GOSTSec/gostcoin/wiki/%5BRU%5D-Mining-in-pool-via-I2P)
