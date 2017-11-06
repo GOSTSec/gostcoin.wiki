@@ -65,10 +65,12 @@ set address=GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN
 	"_comment1" : "Pool webpage is http://pool.gostcoin.i2p/",
 
 	"algo" : "gostd",
-	"intensity": 16,  // интенсивность
+	"_comment2" : "// интенсивность (8-25)",
+	"intensity": 16,
 
 	"url"  : "stratum+tcp://127.0.0.1:3333",
-	"user" : "GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN"  // адрес кошелька
+	"_comment3" : "// адрес кошелька",
+	"user" : "GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN"
 }
 ```
 5. Сохраните изменения и запустите ccminer.exe
