@@ -95,13 +95,13 @@ set address=GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN
   "pools": [
     {
       "url": "stratum+tcp://127.0.0.1:3333",
-      "user": "GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN",  // адрес кошелька
+      "user": "GJTPVtheb3QpAAdFo9BEdjrW7M8PSZw5BN",
       "pass": "x"
     }
   ],
   "algorithm": "gostcoin-mod",
   "device": "all",
-  "intensity": "16"  // интенсивность
+  "intensity": "16"
 }
 ```
 4. Сохраните изменения и запустите sgminer.exe
