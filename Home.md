@@ -4,7 +4,7 @@
 + Of course, there are few types of GOST, basically stading for "gorvenment stardard". We use two of them [GOST R 34.11-2012](https://en.wikipedia.org/wiki/Streebog), GOST R 34.10-2012
 
 ##### Links
-- [Bulding daemon for Windows (MSYS)](https://github.com/GOSTSec/gostcoin/wiki/Bulding-daemon-for-Windows-(MSYS))
+- [Bulding wallet on Windows (MSYS)](https://github.com/GOSTSec/gostcoin/wiki/Bulding-wallet-on-Windows-(MSYS))
 - [Cryptography](https://github.com/GOSTSec/gostcoin/wiki/Cryptography)
 - [Emission](https://github.com/GOSTSec/gostcoin/wiki/Emission)
 - [Genesis](https://github.com/GOSTSec/gostcoin/wiki/Genesis)
