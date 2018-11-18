@@ -16,8 +16,8 @@
 
 ***
 #### Full list of rewards.
-##### When block number less than 42000 then reward equal 4.2 GST plus comission.
-##### When block number more than 42000 and less than 77777 then reward is 7 GST.
-##### When block number equals to 77778 then reward is 10 GST.
-##### After... 5 / 2^(N/306600) where N equals number of block.
-###### P.S(By PLAZ) of my calculations(uncorrect maybe) gostcoin have to ended reward in the ~ 2030-2040 year in progress which now.
+* <42000 reward equal 4.2 GST plus comission.
+* 42000 to 77777 reward is 7 GST.
+* 77778 reward is 10 GST.
+* After... 5 / 2^(N/306600), where N equals number of block.
+###### P.S. (By PLAZ) of my calculations (can be incorrect): Gostcoin have to end reward in the ~ 2030-2040 year with progress like now.
