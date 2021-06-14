@@ -26,9 +26,8 @@ type = client
 address = 127.0.0.1
 port = 3333
 destination = m4f4k3eeaj7otbc254ccj7d5hivguqgnohwelkibr4ddk43qhywa.b32.i2p
-destinationport = 3002
-signaturetype = 9  // gost!
-keys = gostcoin-pool.dat
+destinationport = 3333
+keys = transient
 ```
 4. Сохраните изменения. Запустите **I2Pd**.
 
