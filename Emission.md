@@ -16,7 +16,7 @@
 
 ***
 #### Full list of rewards.
-* <42000 reward equal 4.2 GST plus comission.
+* <42000 reward equal 4.2 GST plus commission.
 * 42000 to 77777 reward is 7 GST.
 * 77778 reward is 10 GST.
 * After... 5 / 2^(N/306600), where N equals number of block.
